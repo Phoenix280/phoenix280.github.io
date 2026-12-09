@@ -1,0 +1,6 @@
+body { margin: 0; background: #f7f7f5; color: #222; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+h1 { font-size: 2rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+a { color: #1a5fb4; }
+.muted { color: #777; font-size: .9rem; }
